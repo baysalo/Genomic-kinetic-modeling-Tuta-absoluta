@@ -1,4 +1,4 @@
-# GBS19: A Genomic Solution for Tuta absoluta Control
+# GBS19: An alternative Genomic Solution for Tuta absoluta Control
 
 This repository provides the bioinformatic and kinetic analysis for ***Serratia* GBS19**. 
 
